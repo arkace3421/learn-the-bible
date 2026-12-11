@@ -58,11 +58,10 @@ footer button{background:none;border:1px solid var(--line);border-radius:8px;pad
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .vis{margin:6px 0 0;color:var(--soft);font-size:.95rem}
 .vis:empty{display:none}
-summary{cursor:pointer;color:var(--red);text-decoration:underline;padding:10px;min-height:44px}
-.share{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 16px;margin-top:10px}
-.share[open]{padding-bottom:20px}
-#qr{display:inline-block;background:#fff;padding:14px;border-radius:10px;border:1px solid var(--line);min-height:250px}
-#qr img,#qr canvas{display:block;width:220px;height:220px}
+.share{text-align:center;margin-top:14px}
+.share p{margin:4px auto 0;font-size:.95rem}
+#qr{display:inline-block;background:#fff;padding:10px;border-radius:10px;border:1px solid var(--line);min-height:172px}
+#qr img,#qr canvas{display:block;width:150px;height:150px}
 .url{font-weight:600;word-break:break-all}
 .share button{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:44px}
 @media print{header>p,.meterbox,summary,#playerWrap,main,footer,.share button{display:none}body{background:#fff}.share{border:0;margin-top:60px}h1{font-size:3rem}#qr{border:0}#qr img,#qr canvas{width:380px;height:380px}.share p{font-size:1.3rem}}
@@ -73,6 +72,12 @@ summary{cursor:pointer;color:var(--red);text-decoration:underline;padding:10px;m
 <div class="wrap">
 <header>
 <h1>Learn the Bible</h1>
+<div class="share" id="share">
+<div id="qr" role="img" aria-label="QR code that opens this page"></div>
+<p>Scan with a phone camera to open this page</p>
+<p class="url">arkace3421.github.io/learn-the-bible</p>
+<button id="printqr">Print this QR code</button>
+</div>
 <p>Every book from Genesis to Revelation, in order. First a short explanation of the book, then the whole book read aloud from the King James Version.</p>
 <div class="meterbox">
 <div class="meterhead"><span>Your progress</span><b id="pct">0%</b></div>
@@ -81,13 +86,6 @@ summary{cursor:pointer;color:var(--red);text-decoration:underline;padding:10px;m
 <p class="vis" id="vis"></p>
 <button class="big" id="go">Start with Genesis</button>
 </div>
-<details class="share" id="share">
-<summary>Share this page (QR code)</summary>
-<div id="qr" role="img" aria-label="QR code that opens this page"></div>
-<p>Point a phone camera at this square to open the page and listen.</p>
-<p class="url">arkace3421.github.io/learn-the-bible</p>
-<button id="printqr">Print this QR code</button>
-</details>
 </header>
 </div>
 <div id="playerWrap"><div class="wrap">
