@@ -18,7 +18,7 @@ header p{margin:8px auto 0;color:var(--soft);max-width:34em}
 .meterhead b{font:700 2rem Georgia,serif;color:var(--red);font-variant-numeric:tabular-nums}
 .meter{height:18px;background:#eadfc8;border-radius:9px;overflow:hidden;margin:8px 0}
 .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--red));border-radius:9px;transition:width .4s}
-#stats{margin:0;color:var(--soft);font-size:.95rem}
+#stats{margin:0 auto;color:var(--soft);font-size:.95rem}
 button{font:inherit;color:inherit;cursor:pointer}
 .big{background:var(--red);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600;margin-top:12px;min-height:48px}
 .big:hover{background:#641818}
@@ -56,15 +56,18 @@ h3{margin:0 0 6px;font-size:1.2rem;display:flex;align-items:center;gap:10px}
 footer{color:var(--soft);font-size:.9rem;padding:24px 0 48px;text-align:center}
 footer button{background:none;border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin-top:10px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.vis{margin:6px 0 0;color:var(--soft);font-size:.95rem}
+.vis{margin:6px auto 0;color:var(--soft);font-size:.95rem}
 .vis:empty{display:none}
 .share{text-align:center;margin-top:14px}
+.ad{background:#fff7e0;border:1px solid var(--gold);border-radius:12px;padding:12px 14px;margin:16px auto 0;max-width:34em;font-size:.95rem}
+.ad a{display:inline-block;margin-top:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 16px;color:var(--red);font-weight:600;text-decoration:none;line-height:26px}
+.ad a:hover{border-color:var(--gold)}
 .share p{margin:4px auto 0;font-size:.95rem}
 #qr{display:inline-block;background:#fff;padding:10px;border-radius:10px;border:1px solid var(--line);min-height:172px}
 #qr img,#qr canvas{display:block;width:150px;height:150px}
 .url{font-weight:600;word-break:break-all}
 .share button{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:44px}
-@media print{header>p,.meterbox,summary,#playerWrap,main,footer,.share button{display:none}body{background:#fff}.share{border:0;margin-top:60px}h1{font-size:3rem}#qr{border:0}#qr img,#qr canvas{width:380px;height:380px}.share p{font-size:1.3rem}}
+@media print{header>p,.ad,.meterbox,summary,#playerWrap,main,footer,.share button{display:none}body{background:#fff}.share{border:0;margin-top:60px}h1{font-size:3rem}#qr{border:0}#qr img,#qr canvas{width:380px;height:380px}.share p{font-size:1.3rem}}
 @media (max-width:480px){h1{font-size:1.8rem}.frame{max-width:340px}}
 </style>
 </head>
@@ -78,6 +81,8 @@ footer button{background:none;border:1px solid var(--line);border-radius:8px;pad
 <p class="url">arkace3421.github.io/learn-the-bible</p>
 <button id="printqr">Print this QR code</button>
 </div>
+<div class="ad"><b>About commercials:</b> these recordings play through YouTube, and YouTube may show a commercial before or during a recording. The commercials are not part of this page. YouTube Premium members who are signed in to YouTube in this browser hear the recordings without them.<br>
+<a href="https://www.youtube.com/premium" target="_blank" rel="noopener">See YouTube Premium</a></div>
 <p>Every book from Genesis to Revelation, in order. First a short explanation of the book, then the whole book read aloud from the King James Version.</p>
 <div class="meterbox">
 <div class="meterhead"><span>Your progress</span><b id="pct">0%</b></div>
